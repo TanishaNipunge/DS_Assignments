@@ -1,0 +1,6 @@
+module CalcModule {
+    interface Calculator {
+        float add(in float a, in float b);
+        float sub(in float a, in float b);
+    };
+};
